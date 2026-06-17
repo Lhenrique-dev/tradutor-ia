@@ -87,3 +87,11 @@ button {
     color: #ffffff;
     font-size: 18px;
 }
+
+@media (max-width: 500px) {
+    .caixa-maior {
+        width: 90%;
+        margin: 0 5%;
+        padding: 15px;
+    }
+}
